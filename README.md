@@ -1,107 +1,126 @@
-# Hello there 👋
 
-I'm **Nitesh Gurjar**, a Full-Stack Developer from India passionate about building scalable web applications and solving real-world problems.
+<div align="center">
 
-I primarily work with **JavaScript**, **TypeScript**, and modern web technologies, with a strong focus on backend development, RESTful APIs, authentication, and database design. I enjoy transforming ideas into reliable, production-ready applications while continuously learning software engineering best practices.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142C46,100:2563EB&height=230&section=header&text=Nitesh%20Gurjar&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=57&descSize=18" />
 
----
+**Building simple, scalable and reliable software.**
 
-## 🚀 Currently
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://niteshgurjar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niteshgurjar/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niteshgurjar9399@gmail.com)
 
-- 💻 Building full-stack web applications
-- 🌱 Learning System Design & Scalable Backend Architecture
-- 📚 Practicing Data Structures & Algorithms
-- ⚡ Exploring distributed systems, caching, and real-time applications
-- 🤝 Open to Software Engineering opportunities
+</div>
 
----
+## About Me
 
-# 🛠 Tech Stack
+I'm a full-stack developer and final-year Computer
+Science student at MITS Gwalior, India, with a strong
+interest in backend engineering and scalable software.
 
-### Languages
+I enjoy building applications that combine thoughtful
+user experiences with reliable APIs, secure authentication
+and efficient database architecture.
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-</p>
+- Building full-stack applications with modern web technologies.
+- Exploring system design, caching and distributed systems.
+- Strengthening my data structures and algorithms skills.
+- Open to software engineering opportunities and collaboration.
 
-### Frontend
+## Engineering Toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-</p>
+**Languages**
 
-### Backend
+![Languages](https://skillicons.dev/icons?i=js,ts&theme=dark)
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio"/>
-  <img src="https://img.shields.io/badge/JWT_Authentication-000000?style=flat-square&logo=jsonwebtokens"/>
-  <img src="https://img.shields.io/badge/NextAuth.js-000000?style=flat-square"/>
-</p>
+**Frontend Development**
 
-### Databases
+![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,html,css&theme=dark)
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-</p>
+**Backend & Databases**
 
-### Developer Tools
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,prisma&theme=dark)
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-</p>
+**Developer Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vercel&theme=dark)
+
+## Selected Work
+
+### Shortify — URL Management Platform
+
+A full-stack URL shortening platform featuring custom
+QR codes, link management and real-time analytics.
+
+`React` `Node.js` `Express` `MongoDB`
+
+[Source Code](https://github.com/theniteshgurjar/shortify) ·
+[Live Demo](https://shortify-vkdm.onrender.com/)
 
 ---
 
-## 💡 Areas of Interest
+### MITS Event Management System
 
-- Backend Development
-- Full-Stack Web Development
-- REST API Design
-- Authentication & Authorization
-- System Design
-- Database Design
-- Real-Time Applications
-- Performance Optimization
-- Clean Architecture
-- Open Source
+A campus management platform designed to streamline
+institutional event workflows, approvals and
+role-based access control.
+
+`TypeScript` `Full-Stack` `RBAC`
+
+[Source Code](https://github.com/theniteshgurjar/Event-Management) ·
+[Live Demo](https://ems-eight-liart.vercel.app/)
 
 ---
 
-## 📫 Connect with Me
+### TrackMyJourney — Train Tracking Application
 
-<p>
-<a href="https://linkedin.com/in/niteshgurjar">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+A web application for live train status, journey
+information and interactive route visualization.
 
-<a href="https://niteshgurjar.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+`React` `Express` `Leaflet` `Tailwind CSS`
 
-<a href="mailto:niteshgurjar9399@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+[Source Code](https://github.com/theniteshgurjar/TrackMyJourney)
 
 ---
 
-> **"Building software that is simple, scalable, and reliable."**
+### Luxe
+
+A TypeScript full-stack project featuring a
+React client, server-side application logic
+and Prisma integration.
+
+`TypeScript` `React` `Prisma`
+
+[Source Code](https://github.com/theniteshgurjar/Luxe)
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=theniteshgurjar&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=theniteshgurjar&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=theniteshgurjar&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+
+</div>
+
+## Currently Exploring
+
+- Scalable backend architecture
+- System design and distributed systems
+- Database design and performance optimization
+- API security and authentication
+- Data structures and algorithms
+
+---
+
+<div align="center">
+
+**Good software is built with purpose, precision and curiosity.**
+
+[Portfolio](https://niteshgurjar.vercel.app) •
+[LinkedIn](https://www.linkedin.com/in/niteshgurjar/) •
+[Email](mailto:niteshgurjar9399@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142C46,100:2563EB&height=100&section=footer" />
+
+</div>
