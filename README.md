@@ -96,10 +96,10 @@ and Prisma integration.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=theniteshgurjar&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=theniteshgurjar&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=theniteshgurjar&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+
 
 </div>
 
