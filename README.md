@@ -64,23 +64,16 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Featured Projects
 
-| Project | Project |
-|:---:|:---:|
-| [![Krikbuzz Live](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/krikbuzz.svg)](https://github.com/theniteshgurjar/krikbuzz-live) | [![MITS Event Management](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/mits-ems.svg)](https://github.com/theniteshgurjar/Event-Management) |
-| [![Shortify](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/shortify.svg)](https://github.com/theniteshgurjar/shortify) | [![TrackMyJourney](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/trackmyjourney.svg)](https://github.com/theniteshgurjar/TrackMyJourney) |
-| [![Luxe](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/luxe.svg)](https://github.com/theniteshgurjar/Luxe) | [![Smart Image Enhancement](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/image-enhancement.svg)](https://github.com/theniteshgurjar/Smart-Image-Enhancement) |
+| Project | Overview | Tech Stack |
+|---|---|---|
+| **[🏏 Krikbuzz Live](https://github.com/theniteshgurjar/krikbuzz-live)** | AI-powered real-time cricket match centre with live updates, predictions, fan chat and an Ask the Match feature. [Live demo](https://krikbuzz-live-50wv.onrender.com) | React · Node.js · WebSocket · MongoDB |
+| **[🏛️ MITS Event Management](https://github.com/theniteshgurjar/Event-Management)** | Campus event proposals, multi-level approvals, venue scheduling, role-based access and analytics. [Live demo](https://ems-eight-liart.vercel.app/) | Next.js · TypeScript · PostgreSQL · Prisma |
+| **[🔗 Shortify](https://github.com/theniteshgurjar/shortify)** | URL shortener with custom aliases, QR codes, click analytics and secure authentication. [Live demo](https://shortify-vkdm.onrender.com/) | React · Express · MongoDB · OAuth |
+| **[🚆 TrackMyJourney](https://github.com/theniteshgurjar/TrackMyJourney)** | Train journey information, status, station boards and interactive route maps. | React · Node.js · MongoDB · Leaflet |
+| **[🛍️ Luxe](https://github.com/theniteshgurjar/Luxe)** | E-commerce platform with Google sign-in, wishlist, cart, Razorpay payments and admin tools. | React · Node.js · PostgreSQL · Prisma |
+| **[🖼️ Smart Image Enhancement](https://github.com/theniteshgurjar/Smart-Image-Enhancement)** | Desktop image enhancement app using low-contrast detection and adjustable CLAHE. | Python · OpenCV · Tkinter · NumPy |
 
-**Krikbuzz Live** — AI-powered real-time cricket match centre with WebSocket updates, predictions, moderated chat, and grounded AI features. *India AI Open 2026 — Round 2, Full Stack Developer track (Solo); match data is simulated.*
-
-**MITS Event Management** — Institutional event proposals, multi-tier approvals, venue scheduling, role-based access, analytics, and reporting.
-
-**Shortify** — URL shortening, custom QR codes, click analytics, and secure authentication.
-
-**TrackMyJourney** — Train status, journey details, station boards, and interactive route maps.
-
-**Luxe** — E-commerce with Google sign-in, wishlist, cart, Razorpay payments, order tracking, and admin tools.
-
-**Smart Image Enhancement** — Desktop image enhancement using automatic low-contrast detection and adjustable CLAHE.
+<sub>Krikbuzz Live: India AI Open 2026 — Round 2, Full Stack Developer track (Solo). Match data is simulated and labeled as such.</sub>
 
 ## Engineering Focus
 
