@@ -64,18 +64,11 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/theniteshgurjar/krikbuzz-live"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/krikbuzz.svg" alt="Krikbuzz Live project card" /></a>
-<a href="https://github.com/theniteshgurjar/Event-Management"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/mits-ems.svg" alt="MITS Event Management project card" /></a>
-
-<a href="https://github.com/theniteshgurjar/shortify"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/shortify.svg" alt="Shortify project card" /></a>
-<a href="https://github.com/theniteshgurjar/TrackMyJourney"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/trackmyjourney.svg" alt="TrackMyJourney project card" /></a>
-
-<a href="https://github.com/theniteshgurjar/Luxe"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/luxe.svg" alt="Luxe project card" /></a>
-<a href="https://github.com/theniteshgurjar/Smart-Image-Enhancement"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/image-enhancement.svg" alt="Smart Image Enhancement project card" /></a>
-
-</div>
+| Project | Project |
+|:---:|:---:|
+| [![Krikbuzz Live](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/krikbuzz.svg)](https://github.com/theniteshgurjar/krikbuzz-live) | [![MITS Event Management](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/mits-ems.svg)](https://github.com/theniteshgurjar/Event-Management) |
+| [![Shortify](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/shortify.svg)](https://github.com/theniteshgurjar/shortify) | [![TrackMyJourney](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/trackmyjourney.svg)](https://github.com/theniteshgurjar/TrackMyJourney) |
+| [![Luxe](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/luxe.svg)](https://github.com/theniteshgurjar/Luxe) | [![Smart Image Enhancement](https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/image-enhancement.svg)](https://github.com/theniteshgurjar/Smart-Image-Enhancement) |
 
 **Krikbuzz Live** — AI-powered real-time cricket match centre with WebSocket updates, predictions, moderated chat, and grounded AI features. *India AI Open 2026 — Round 2, Full Stack Developer track (Solo); match data is simulated.*
 
