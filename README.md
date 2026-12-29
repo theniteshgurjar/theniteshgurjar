@@ -64,88 +64,30 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🏏 Krikbuzz Live
-**AI-powered real-time cricket match centre**
+<a href="https://github.com/theniteshgurjar/krikbuzz-live"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/krikbuzz.svg" alt="Krikbuzz Live project card" /></a>
+<a href="https://github.com/theniteshgurjar/Event-Management"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/mits-ems.svg" alt="MITS Event Management project card" /></a>
 
-A real-time match experience featuring WebSocket live updates, replay-safe reconnection, predictions, leaderboard, moderated fan chat, ball-by-ball commentary, and an AI-powered “Ask the Match” feature.
+<a href="https://github.com/theniteshgurjar/shortify"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/shortify.svg" alt="Shortify project card" /></a>
+<a href="https://github.com/theniteshgurjar/TrackMyJourney"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/trackmyjourney.svg" alt="TrackMyJourney project card" /></a>
 
-**React · Node.js · Express · MongoDB · WebSocket · LLM**
+<a href="https://github.com/theniteshgurjar/Luxe"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/luxe.svg" alt="Luxe project card" /></a>
+<a href="https://github.com/theniteshgurjar/Smart-Image-Enhancement"><img width="49%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/image-enhancement.svg" alt="Smart Image Enhancement project card" /></a>
 
-[Repository](https://github.com/theniteshgurjar/krikbuzz-live) · [Live Demo](https://krikbuzz-live-50wv.onrender.com)
+</div>
 
-<sub>India AI Open 2026 — Round 2, Full Stack Developer track (Solo). Match data is simulated and labeled as such.</sub>
+**Krikbuzz Live** — AI-powered real-time cricket match centre with WebSocket updates, predictions, moderated chat, and grounded AI features. *India AI Open 2026 — Round 2, Full Stack Developer track (Solo); match data is simulated.*
 
-</td>
-<td width="50%" valign="top">
+**MITS Event Management** — Institutional event proposals, multi-tier approvals, venue scheduling, role-based access, analytics, and reporting.
 
-### 🏛️ MITS Event Management
-**Institutional event and approval workflow platform**
+**Shortify** — URL shortening, custom QR codes, click analytics, and secure authentication.
 
-A campus platform for event proposals, multi-level approvals, venue scheduling, role-based access, notifications, analytics, and post-event reporting.
+**TrackMyJourney** — Train status, journey details, station boards, and interactive route maps.
 
-**Next.js · TypeScript · Node.js · Express · PostgreSQL · Prisma**
+**Luxe** — E-commerce with Google sign-in, wishlist, cart, Razorpay payments, order tracking, and admin tools.
 
-[Repository](https://github.com/theniteshgurjar/Event-Management) · [Live Demo](https://ems-eight-liart.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔗 Shortify
-**URL shortener, QR codes, and link analytics**
-
-A full-stack link management platform with custom aliases, QR code generation, click analytics, device and referrer insights, and secure authentication.
-
-**React · Node.js · Express · MongoDB · OAuth · Recharts**
-
-[Repository](https://github.com/theniteshgurjar/shortify) · [Live Demo](https://shortify-vkdm.onrender.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚆 TrackMyJourney
-**Train tracking and journey information**
-
-A train information application with live status, journey details, station boards, and interactive route maps.
-
-**React · Vite · Node.js · Express · MongoDB · Leaflet**
-
-[Repository](https://github.com/theniteshgurjar/TrackMyJourney)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ Luxe
-**Full-stack e-commerce platform**
-
-A shopping platform with Google sign-in, product search, wishlist, cart, Razorpay payments, order tracking, returns, and an admin dashboard.
-
-**React · Node.js · Express · PostgreSQL · Prisma · Razorpay**
-
-[Repository](https://github.com/theniteshgurjar/Luxe)
-
-</td>
-<td width="50%" valign="top">
-
-### 🖼️ Smart Image Enhancement
-**Desktop image enhancement application**
-
-A Python desktop tool that detects low-contrast images and applies adjustable CLAHE enhancement, with before-and-after comparison.
-
-**Python · OpenCV · Tkinter · Pillow · NumPy**
-
-[Repository](https://github.com/theniteshgurjar/Smart-Image-Enhancement)
-
-</td>
-</tr>
-</table>
+**Smart Image Enhancement** — Desktop image enhancement using automatic low-contrast detection and adjustable CLAHE.
 
 ## Engineering Focus
 
