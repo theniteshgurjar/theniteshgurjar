@@ -38,10 +38,6 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Tech Stack
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/tech-stack-banner.svg" alt="Technology stack overview" />
-</div>
-
 **Languages**
 
 <p>
