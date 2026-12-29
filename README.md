@@ -87,10 +87,6 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Engineering Focus
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/engineering-focus.svg" alt="Engineering principles: API design, data modeling, real-time systems and security" />
-</div>
-
 - **Backend engineering:** API design, authentication, authorization, validation, and error handling
 - **Data & persistence:** MongoDB, PostgreSQL, Prisma, and database modeling
 - **Real-time systems:** WebSockets, event updates, reconnection, and consistency
@@ -101,10 +97,8 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=theniteshgurjar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=theniteshgurjar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theniteshgurjar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=theniteshgurjar&theme=tokyo-night&hide_border=true)](https://github.com/theniteshgurjar)
 
@@ -114,7 +108,6 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/connect-banner.svg" alt="Let's connect and build something meaningful" />
 
 I'm always interested in connecting with developers, learning from new projects, and collaborating on useful ideas.
 
@@ -123,7 +116,5 @@ I'm always interested in connecting with developers, learning from new projects,
 [![Email](https://img.shields.io/badge/Email-niteshgurjar9399%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niteshgurjar9399@gmail.com)
 
 **Thanks for visiting!**
-
-<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/connect-banner.svg" alt="Thanks for visiting" />
 
 </div>
