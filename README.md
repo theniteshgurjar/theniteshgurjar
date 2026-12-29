@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:2563EB&height=230&section=header&text=Nitesh%20Gurjar&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Backend%20Engineering%20%7C%20AI&descAlignY=58&descSize=17" />
+<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/hero-banner.svg" alt="Nitesh Gurjar - Full-Stack Developer and Backend Engineering" />
 
 ### Building useful products with clean code, thoughtful design, and reliable engineering.
 
@@ -37,6 +37,10 @@ I enjoy building full-stack applications, designing backend systems, and turning
 - 🤝 Open to learning, collaboration, and meaningful engineering opportunities
 
 ## Tech Stack
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/tech-stack-banner.svg" alt="Technology stack overview" />
+</div>
 
 **Languages**
 
@@ -87,6 +91,10 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Engineering Focus
 
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/engineering-focus.svg" alt="Engineering principles: API design, data modeling, real-time systems and security" />
+</div>
+
 - **Backend engineering:** API design, authentication, authorization, validation, and error handling
 - **Data & persistence:** MongoDB, PostgreSQL, Prisma, and database modeling
 - **Real-time systems:** WebSockets, event updates, reconnection, and consistency
@@ -110,6 +118,8 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 <div align="center">
 
+<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/connect-banner.svg" alt="Let's connect and build something meaningful" />
+
 I'm always interested in connecting with developers, learning from new projects, and collaborating on useful ideas.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-niteshgurjar.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://niteshgurjar.vercel.app)
@@ -118,6 +128,6 @@ I'm always interested in connecting with developers, learning from new projects,
 
 **Thanks for visiting!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:2563EB&height=110&section=footer" />
+<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/connect-banner.svg" alt="Thanks for visiting" />
 
 </div>
