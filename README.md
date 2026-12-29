@@ -110,6 +110,20 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 </div>
 
+## LeetCode
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/leetcode-banner.svg" alt="Nitesh Gurjar LeetCode progress" />
+
+<a href="https://leetcode.com/u/niteshgurjar/">
+  <img src="https://leetcode-stats.tashif.codes/niteshgurjar/stats/svg?theme=dark" width="75%" alt="Live LeetCode statistics for niteshgurjar" />
+</a>
+
+[**View my LeetCode profile →**](https://leetcode.com/u/niteshgurjar/)
+
+</div>
+
 ## Connect
 
 <div align="center">
