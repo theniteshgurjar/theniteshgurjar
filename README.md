@@ -64,16 +64,26 @@ I enjoy building full-stack applications, designing backend systems, and turning
 
 ## Featured Projects
 
-| Project | Overview | Tech Stack |
-|---|---|---|
-| **[🏏 Krikbuzz Live](https://github.com/theniteshgurjar/krikbuzz-live)** | AI-powered real-time cricket match centre with live updates, predictions, fan chat and an Ask the Match feature. [Live demo](https://krikbuzz-live-50wv.onrender.com) | React · Node.js · WebSocket · MongoDB |
-| **[🏛️ MITS Event Management](https://github.com/theniteshgurjar/Event-Management)** | Campus event proposals, multi-level approvals, venue scheduling, role-based access and analytics. [Live demo](https://ems-eight-liart.vercel.app/) | Next.js · TypeScript · PostgreSQL · Prisma |
-| **[🔗 Shortify](https://github.com/theniteshgurjar/shortify)** | URL shortener with custom aliases, QR codes, click analytics and secure authentication. [Live demo](https://shortify-vkdm.onrender.com/) | React · Express · MongoDB · OAuth |
-| **[🚆 TrackMyJourney](https://github.com/theniteshgurjar/TrackMyJourney)** | Train journey information, status, station boards and interactive route maps. | React · Node.js · MongoDB · Leaflet |
-| **[🛍️ Luxe](https://github.com/theniteshgurjar/Luxe)** | E-commerce platform with Google sign-in, wishlist, cart, Razorpay payments and admin tools. | React · Node.js · PostgreSQL · Prisma |
-| **[🖼️ Smart Image Enhancement](https://github.com/theniteshgurjar/Smart-Image-Enhancement)** | Desktop image enhancement app using low-contrast detection and adjustable CLAHE. | Python · OpenCV · Tkinter · NumPy |
-
-<sub>Krikbuzz Live: India AI Open 2026 — Round 2, Full Stack Developer track (Solo). Match data is simulated and labeled as such.</sub>
+<div align="center">
+  <a href="https://github.com/theniteshgurjar/krikbuzz-live">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/krikbuzz.svg" width="49%" alt="Krikbuzz Live - real-time cricket with AI match insights" />
+  </a>
+  <a href="https://github.com/theniteshgurjar/Event-Management">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/mits-ems.svg" width="49%" alt="MITS Event Management - campus event workflows" />
+  </a>
+  <a href="https://github.com/theniteshgurjar/shortify">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/shortify.svg" width="49%" alt="Shortify - short links and QR analytics" />
+  </a>
+  <a href="https://github.com/theniteshgurjar/TrackMyJourney">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/trackmyjourney.svg" width="49%" alt="TrackMyJourney - train journeys and route maps" />
+  </a>
+  <a href="https://github.com/theniteshgurjar/Luxe">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/luxe.svg" width="49%" alt="Luxe - e-commerce and payments" />
+  </a>
+  <a href="https://github.com/theniteshgurjar/Smart-Image-Enhancement">
+    <img src="https://raw.githubusercontent.com/theniteshgurjar/theniteshgurjar/main/assets/projects/image-enhancement.svg" width="49%" alt="Smart Image Enhancement - computer vision desktop app" />
+  </a>
+</div>
 
 ## Engineering Focus
 
